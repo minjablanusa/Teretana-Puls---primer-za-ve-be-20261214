@@ -1,0 +1,31 @@
+const lista = document.querySelector("#lista-treninga")
+const brojac = document.querySelector("#brojac")
+
+function prikaziTreninge(niz) {
+     lista.innerHTML="";
+
+    niz.forEach((t) => {
+        lista.innerHTML += `
+ <article class="kartica">
+          <span class="oznaka">$(t.kategorija)</span>
+          <h3>$(t.nayiv)</h3>
+          <ul class="detalji">
+            <li>$(t.dan)</li>
+            <li>Trener: $(t.trener)</li>
+            <li>Trajanje: $(t.trajanje)</li>
+          </ul>
+          <div class="kartica-dno">
+            <span class="cena">$(t.cena)</span>
+            <span class="mesta">$(t.mesta)</span>
+          </div>
+          <a href="rezervacija.html" class="dugme">Rezerviši</a>
+        </article>
+        `
+        
+    });
+    brojac.textContent = `prikazano $(biy.length) do $(treninyi.length)trninga`;
+
+}
+
+
+ptikaziTreninge(treninzi);
